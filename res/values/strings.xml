@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Remote for Netflix</string>
+    <string name="desc">Turns the TV remote into a mouse pointer for the Netflix phone app: arrows move a cursor, OK clicks exactly under it. Only acts while Netflix is on screen; no internet permission.</string>
+</resources>

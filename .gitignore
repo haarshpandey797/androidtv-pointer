@@ -1,0 +1,7 @@
+build/
+*.apk
+keystore/
+*.jks
+*.keystore
+res/mipmap-xhdpi/icon.png
+res/drawable-nodpi/banner.png
